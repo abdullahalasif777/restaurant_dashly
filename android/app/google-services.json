@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "640838747774",
+    "firebase_url": "https://dashly-foodie-script-default-rtdb.firebaseio.com",
+    "project_id": "dashly-foodie-script",
+    "storage_bucket": "dashly-foodie-script.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640838747774:android:8cbcdc0218fb1e5d7bfa2f",
+        "android_client_info": {
+          "package_name": "com.dashly.restaurant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "640838747774-1qv3tup11qt39ic11ubf0of2m5cebukm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXnOsspm7l_L1d8Ukz0NPgHI8VmvUQPnc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "640838747774-1qv3tup11qt39ic11ubf0of2m5cebukm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
